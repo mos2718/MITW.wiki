@@ -24,3 +24,8 @@ MI TW 聯測基於 HL7 FHIR 及 DICOMWeb 國際標準，將逐年逐步地輔導
 1. [藥物處方及用藥紀錄](https://mos2718.github.io/MITW/2020/PHRmedication.html)
 1. [醫學影像標記](https://github.com/mos2718/MITW/tree/master/2020/docs/WG4.pptx)
 1. [PHR 病人及其健康紀錄互通(整體測試)](https://mos2718.github.io/MITW/2020/PHRPatient.html)
+
+## 參與機制、聯測時程 ##
+## 參考資料 ##
+* [FHIR 簡介](https://mos2718.github.io/MITW/2020/Index.html)
+* [DICOMWeb 簡介](https://github.com/mos2718/MITW/tree/master/2020/docs/DICOMWeb.pptx)
